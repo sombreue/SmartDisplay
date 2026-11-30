@@ -1,4 +1,4 @@
-const CACHE_NAME = "smart-display-v0.3";
+const CACHE_NAME = "smart-display-v0.3.1";
 const FILES = [
   "/SmartDisplay/",
   "/SmartDisplay/index.html",
