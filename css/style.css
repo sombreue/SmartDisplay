@@ -240,7 +240,7 @@ button { font: inherit; }
 @media (max-height: 500px) and (orientation: landscape) {
   .dashboard { padding-top: 13px; padding-bottom: 13px; }
   .main-content { gap: 22px; }
-  .clock { font-size: clamp(72px, 18vh, 126px); }
+  .clock { font-size: clamp(100px, 27vh, 160px); }
   .eyebrow { margin-bottom: 7px; }
   .clock-bottom { margin-top: 13px; }
   .side-panel { gap: 13px; }
