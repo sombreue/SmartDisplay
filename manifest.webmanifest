@@ -1,0 +1,26 @@
+{
+  "id": "/SmartDisplay/",
+  "name": "Smart Display",
+  "short_name": "Smart Display",
+  "description": "Dashboard minimalista para seu setup.",
+  "start_url": "/SmartDisplay/",
+  "scope": "/SmartDisplay/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#090b09",
+  "theme_color": "#090b09",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
