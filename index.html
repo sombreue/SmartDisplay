@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090b09">
+  <meta name="description" content="Smart Display minimalista para seu setup.">
+  <title>Smart Display</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/weather.js" defer></script>
+</head>
+<body>
+  <main class="dashboard">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>SMART<span class="accent">DISPLAY</span></span>
+      </div>
+      <div class="status">
+        <span class="status-dot"></span>
+        <span>PERSONAL DASHBOARD</span>
+      </div>
+    </header>
+
+    <section class="main-content" aria-label="Informações principais">
+      <div class="clock-panel">
+        <p class="eyebrow">HORÁRIO LOCAL</p>
+        <time id="clock" class="clock" aria-live="off">--:--</time>
+        <div class="clock-bottom">
+          <span class="live-indicator"></span>
+          <span>EM TEMPO REAL</span>
+        </div>
+      </div>
+
+      <div class="side-panel">
+        <div class="date-block">
+          <p class="eyebrow">HOJE É</p>
+          <p id="weekday" class="weekday">Carregando...</p>
+          <p id="date" class="date">-- de -------- de ----</p>
+        </div>
+
+        <div class="weather-block" aria-live="polite">
+          <div class="weather-heading">
+            <p class="eyebrow">CLIMA AGORA</p>
+            <span id="weather-status" class="weather-status">LOCALIZAÇÃO</span>
+          </div>
+          <div class="weather-main">
+            <span id="weather-icon" class="weather-icon" aria-hidden="true">◌</span>
+            <span id="temperature" class="temperature">--°</span>
+          </div>
+          <p id="weather-description" class="weather-description">Aguardando localização...</p>
+          <div class="weather-details">
+            <span id="feels-like">Sensação --°</span>
+            <span id="humidity">Umidade --%</span>
+          </div>
+          <div class="weather-range">
+            <span id="weather-location">Sua localização</span>
+            <span id="min-max">Mín. --° / Máx. --°</span>
+          </div>
+          <button id="retry-location" class="retry-button" type="button" hidden>Tentar novamente</button>
+        </div>
+
+        <div class="greeting-block">
+          <p class="eyebrow">MENSAGEM DO SISTEMA</p>
+          <p id="greeting" class="greeting">Olá.</p>
+          <p class="subtext">Seu espaço. Seu ritmo.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>DESIGNED FOR YOUR DESK</span>
+      <span class="version">SD / <strong>0.2.0</strong></span>
+    </footer>
+  </main>
+</body>
+</html>
